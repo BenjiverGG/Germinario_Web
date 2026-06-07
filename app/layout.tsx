@@ -48,6 +48,7 @@ export default function RootLayout({
     <html
       lang="es"
       className={`${jost.variable} ${cormorant.variable} bg-[#E2EECE]`}
+      suppressHydrationWarning
     >
       <body className="font-sans antialiased">
         {children}

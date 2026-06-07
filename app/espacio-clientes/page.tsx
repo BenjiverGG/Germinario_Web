@@ -2,7 +2,6 @@ import { Nav } from "@/components/germinario/nav"
 import { Footer } from "@/components/germinario/footer"
 import { ClientHero } from "@/components/espacio-clientes/client-hero"
 import { ProgressTimeline } from "@/components/espacio-clientes/progress-timeline"
-import { Chatbot } from "@/components/espacio-clientes/chatbot"
 
 export const metadata = {
   title: "Espacio Clientes — Germinario Arquitectura",
@@ -17,7 +16,6 @@ export default function EspacioClientesPage() {
       <ClientHero />
       <ProgressTimeline />
       <Footer />
-      <Chatbot />
     </main>
   )
 }
